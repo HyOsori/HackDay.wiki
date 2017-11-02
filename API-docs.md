@@ -48,3 +48,19 @@ Welcome to the Osori-HackDay wiki!
                 "link": (string),  // contributor profile link
             }
             ```
+
+## 공지사항
+
+* method: ***websocket***
+
+* path: `/notice`
+
+* only receive ...
+
+```
+{
+    "title": (string)
+    "message": (string)
+    "auth": (string) // 이건 서버가 무분별한 공지를 하지 않기 위해 만든 auth key 를 넣으면 되
+}
+```
