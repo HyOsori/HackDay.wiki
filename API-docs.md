@@ -34,7 +34,8 @@ Welcome to the Osori-HackDay wiki!
                 "link": (string),  // repository link
                 "repo_size": (number), // repository size (unit KB)
                 "star": (number),  // repository star count
-                "users": [(Contributor0), (Contributor1), ...]
+                "commit": (number),
+                "users": [(Contributor0), (Contributor1), ...],
                         // repository contributors .. - contributor 객체는 밑에 정의 됨
             }
             ```
@@ -44,10 +45,26 @@ Welcome to the Osori-HackDay wiki!
             ```javascript
             {
                 "name": (string),  // contributor name
-                "commit_count": (number),  // contributor commit count on this repository
+                "commit": (number),  // contributor commit count on this repository
                 "link": (string),  // contributor profile link
             }
             ```
+
+## Awesome
+
+현재 best contributor 와 best commit repository 를 보여준다
+
+* method: ***GET***
+
+* path: `/awesome`
+
+* response
+    ```
+    {
+        "best_commit_contributor": (Contributor)
+        "best_commit_repo": (Repository)
+    }
+    ```
 
 ## 공지사항
 
