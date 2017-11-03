@@ -66,18 +66,40 @@ Welcome to the Osori-HackDay wiki!
     }
     ```
 
-## 공지사항
+## Home websocket
 
 * method: ***websocket***
 
-* path: `/notice`
+* path: `/conn`
 
-* only receive ...
+* send to server
 
-```
-{
-    "title": (string)
-    "message": (string)
-    "auth": (string) // 이건 서버가 무분별한 공지를 하지 않기 위해 만든 auth key 를 넣으면 되
-}
-```
+    *send chat*
+    ```
+    {
+        "name": (string),
+        "message": (string),
+        "type": "message"
+    }
+    ```
+
+* receive from server
+
+    *receive chat*
+    ```
+    {
+        "name": (string),
+        "message": (string),
+        "type": "message"
+    }
+    ```
+
+    *receive notice*
+    ```
+    {
+        "title": (string),
+        "message": (string),
+        "type": "notice"
+    }
+    ```
+## 
